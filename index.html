@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profit And Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="app-container">
+    <h1>Profit Tracker</h1>
+
+    <!--Balance Display Card-->
+    <div class="balance-card">
+      <P>Net Balance</P>
+      <h2 id="balance">GHS 0.00 🤑🤑🤑</h2>
+    </div>
+
+    <!--Input Form-->
+    <form id="transaction-form">
+      <input type="text" id="description" placeholder="Item (e.g, 10GB Bundle sale)" required>
+      <input type="number" id="amount" placeholder="Amount (e.g, 50)" step="0.01" required>
+
+      <select id="type">
+        <option value="income">Income (+)</option>
+        <option value="expense">Expense (-)</option>
+      </select>
+
+      <button type="submit">Add Transaction</button>
+    </form>
+
+    <!--History Section-->
+    <h3>History👩‍💻</h3>
+
+    <!--JavaScript will inject <li> items inside this <ul>-->
+    <ul id="transactions-list"></ul>
+
+    <!-- Connects our javascript file at the bottom so HTML loads first-->
+    <script src="script.js"></script>
+</body>
+
+
+</html>

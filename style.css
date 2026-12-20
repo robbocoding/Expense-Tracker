@@ -1,0 +1,114 @@
+body {
+  background-color: #f4f7f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+
+}
+
+.app-container {
+  background-color: #ffffff;
+  width: 100%;
+  max-width: 400px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+}
+
+.balance-card {
+  background: #1e293b;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.balance-card p {
+  font-size: 0.9rem;
+  opacity: 0.8;
+}
+
+.balance-card h2 {
+  font-size: 2rem;
+  margin-top: 5px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 25px;
+}
+
+input,
+select,
+button {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+}
+
+button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+h3 {
+  margin-bottom: 10px;
+  color: #334155;
+  border-bottom: 1px solid #e2e8f0;
+  padding-bottom: 5px;
+}
+
+ul {
+  list-style: none;
+}
+
+/*Styles for list items that javascript will create */
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f8fafc;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 6px;
+  border-left: 5px solid gray;
+}
+
+/* Dynamic classes added by javascript */
+
+li.income {
+  border-left-color: #16a34a;
+}
+
+li.expense {
+  border-left-color: #dc2626;
+}
+
+.delete-btn {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  margin-left: 10px;
+}
